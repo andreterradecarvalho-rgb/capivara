@@ -1,0 +1,15 @@
+{
+  "name": "Capivara Controladora",
+  "short_name": "Capivara",
+  "description": "Controle financeiro pessoal com sincronização manual por arquivo.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6fa",
+  "theme_color": "#f4f6fa",
+  "icons": [
+    {"src": "assets/app-icon.png", "sizes": "1254x1254", "type": "image/png", "purpose": "any"}
+  ]
+}

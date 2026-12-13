@@ -1,0 +1,23 @@
+CAPIVARA CONTROLADORA — WEB
+
+Esta é uma versão web responsiva para celular, iPhone e iPad. Os dados ficam no armazenamento local do navegador. A sincronização entre dispositivos é manual: exporte um JSON em um aparelho e importe esse mesmo arquivo no outro.
+
+ARQUIVOS
+- index.html: aplicativo
+- manifest.webmanifest e service-worker.js: suporte para instalação e uso offline depois de publicado em HTTPS
+- assets: ícones e imagem da capivara
+
+ABRIR
+Abra index.html em um navegador compatível. Para instalar como web app na tela inicial do iPhone/iPad e habilitar o uso offline confiável, publique a pasta inteira em um endereço HTTPS. No Safari, abra o endereço publicado, toque em Compartilhar e escolha “Adicionar à Tela de Início”.
+
+SINCRONIZAR DADOS
+1. No aparelho de origem, abra Importar e exportar e toque em Exportar dados.
+2. Transfira o arquivo JSON para o outro aparelho.
+3. No destino, escolha Importar dados e selecione o arquivo.
+4. A importação substitui os dados locais atuais do navegador.
+
+COMPATIBILIDADE
+O JSON exportado usa o formato de backup do Capivara Controladora para Mac. Arquivos Mac com vários perfis permitem escolher um perfil para importar. Arquivos do web app podem ser importados no aplicativo Mac como backup de um perfil.
+
+SEGURANÇA
+O backup JSON não é criptografado. Qualquer pessoa que tenha acesso ao arquivo poderá ler os dados. Os dados locais permanecem no navegador/aparelho e não são enviados a um serviço de sincronização.
